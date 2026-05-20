@@ -1,5 +1,4 @@
-## Hi there👋
-## I am Igor França
+## Hi there👋, i am Igor França
 
 
 <div align="center">
