@@ -3,6 +3,7 @@
 
 <td align="right">
 
+  
 <a href="https://www.linkedin.com/in/igor-frança-candido-808940348">
   <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
 </a>
@@ -13,6 +14,8 @@
 
 
 </td>
+
+
 
 ---
 I am a Backend & Fullstack Developer focused on scalable systems, modern interfaces and product-oriented solutions.
