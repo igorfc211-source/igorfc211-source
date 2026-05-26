@@ -3,17 +3,14 @@
 
 <td align="right">
 
-<a href="https://linkedin.com/in/SEU">
+<a href="https://www.linkedin.com/in/igor-frança-candido-808940348">
   <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
 </a>
 
-<a href="mailto:SEUEMAIL">
+<a href="mailto:igorfc211@gmail.com">
   <img width="22" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" />
 </a>
 
-<a href="https://seuportfolio.com">
-  <img width="22" src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" />
-</a>
 
 </td>
 
@@ -60,6 +57,5 @@ Landing pages and event systems focused on conversion and modern UI/UX.
 ---
 ## Contact
 
-- LinkedIn
-- Portfolio
-- Email
+- LinkedIn : https://www.linkedin.com/in/igor-frança-candido-808940348
+- Email: igorfc211@gmail.com
